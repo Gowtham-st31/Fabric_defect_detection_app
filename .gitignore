@@ -1,0 +1,23 @@
+.gradle/
+.idea/
+.jdk/
+.kotlin/
+**/.DS_Store
+
+# Local config
+local.properties
+
+# Build outputs
+**/build/
+
+# Logs
+*.log
+hs_err_pid*
+replay_pid*
+
+# Keystores (if any)
+*.jks
+*.keystore
+
+# NDK / CMake (if any)
+.cxx/
